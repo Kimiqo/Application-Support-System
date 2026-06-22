@@ -1,0 +1,141 @@
+import { queryParams, type RouteQueryOptions, type RouteDefinition, type RouteFormDefinition } from './../../../../../wayfinder'
+/**
+* @see \App\Http\Controllers\Settings\AppearanceController::edit
+* @see app/Http/Controllers/Settings/AppearanceController.php:11
+* @route '/settings/appearance'
+*/
+export const edit = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
+    url: edit.url(options),
+    method: 'get',
+})
+
+edit.definition = {
+    methods: ["get","head"],
+    url: '/settings/appearance',
+} satisfies RouteDefinition<["get","head"]>
+
+/**
+* @see \App\Http\Controllers\Settings\AppearanceController::edit
+* @see app/Http/Controllers/Settings/AppearanceController.php:11
+* @route '/settings/appearance'
+*/
+edit.url = (options?: RouteQueryOptions) => {
+    return edit.definition.url + queryParams(options)
+}
+
+/**
+* @see \App\Http\Controllers\Settings\AppearanceController::edit
+* @see app/Http/Controllers/Settings/AppearanceController.php:11
+* @route '/settings/appearance'
+*/
+edit.get = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
+    url: edit.url(options),
+    method: 'get',
+})
+
+/**
+* @see \App\Http\Controllers\Settings\AppearanceController::edit
+* @see app/Http/Controllers/Settings/AppearanceController.php:11
+* @route '/settings/appearance'
+*/
+edit.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
+    url: edit.url(options),
+    method: 'head',
+})
+
+/**
+* @see \App\Http\Controllers\Settings\AppearanceController::edit
+* @see app/Http/Controllers/Settings/AppearanceController.php:11
+* @route '/settings/appearance'
+*/
+const editForm = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
+    action: edit.url(options),
+    method: 'get',
+})
+
+/**
+* @see \App\Http\Controllers\Settings\AppearanceController::edit
+* @see app/Http/Controllers/Settings/AppearanceController.php:11
+* @route '/settings/appearance'
+*/
+editForm.get = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
+    action: edit.url(options),
+    method: 'get',
+})
+
+/**
+* @see \App\Http\Controllers\Settings\AppearanceController::edit
+* @see app/Http/Controllers/Settings/AppearanceController.php:11
+* @route '/settings/appearance'
+*/
+editForm.head = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
+    action: edit.url({
+        [options?.mergeQuery ? 'mergeQuery' : 'query']: {
+            _method: 'HEAD',
+            ...(options?.query ?? options?.mergeQuery ?? {}),
+        }
+    }),
+    method: 'get',
+})
+
+edit.form = editForm
+
+/**
+* @see \App\Http\Controllers\Settings\AppearanceController::update
+* @see app/Http/Controllers/Settings/AppearanceController.php:18
+* @route '/settings/appearance'
+*/
+export const update = (options?: RouteQueryOptions): RouteDefinition<'post'> => ({
+    url: update.url(options),
+    method: 'post',
+})
+
+update.definition = {
+    methods: ["post"],
+    url: '/settings/appearance',
+} satisfies RouteDefinition<["post"]>
+
+/**
+* @see \App\Http\Controllers\Settings\AppearanceController::update
+* @see app/Http/Controllers/Settings/AppearanceController.php:18
+* @route '/settings/appearance'
+*/
+update.url = (options?: RouteQueryOptions) => {
+    return update.definition.url + queryParams(options)
+}
+
+/**
+* @see \App\Http\Controllers\Settings\AppearanceController::update
+* @see app/Http/Controllers/Settings/AppearanceController.php:18
+* @route '/settings/appearance'
+*/
+update.post = (options?: RouteQueryOptions): RouteDefinition<'post'> => ({
+    url: update.url(options),
+    method: 'post',
+})
+
+/**
+* @see \App\Http\Controllers\Settings\AppearanceController::update
+* @see app/Http/Controllers/Settings/AppearanceController.php:18
+* @route '/settings/appearance'
+*/
+const updateForm = (options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
+    action: update.url(options),
+    method: 'post',
+})
+
+/**
+* @see \App\Http\Controllers\Settings\AppearanceController::update
+* @see app/Http/Controllers/Settings/AppearanceController.php:18
+* @route '/settings/appearance'
+*/
+updateForm.post = (options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
+    action: update.url(options),
+    method: 'post',
+})
+
+update.form = updateForm
+
+const AppearanceController = { edit, update }
+
+export default AppearanceController
