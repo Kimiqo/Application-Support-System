@@ -3,7 +3,7 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>{{ config('app.name', 'Task Tracker') }}</title>
+        <title>Task Tracker</title>
         <script>
             (function() {
                 const appearance = '{{ $appearance ?? "system" }}';
@@ -23,7 +23,7 @@
                         <div class="flex items-center gap-3 px-2">
                             <img src="{{ asset('images/task_tracker_logo.png') }}" alt="Logo" class="h-10 w-auto object-contain mix-blend-multiply">
                             <div>
-                                <p class="text-base font-bold text-slate-900 tracking-tight">{{ config('app.name', 'Task Tracker') }}</p>
+                                <p class="text-base font-bold text-slate-900 tracking-tight">Task Tracker</p>
                                 <p class="text-xs text-slate-500 font-medium">Support operations</p>
                             </div>
                         </div>

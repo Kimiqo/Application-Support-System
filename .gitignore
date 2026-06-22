@@ -31,3 +31,7 @@ yarn-error.log
 /AGENTS.md
 /CLAUDE.md
 /boost.json
+
+# Local deploy files
+/.local_fly
+/storage_
