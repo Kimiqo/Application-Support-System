@@ -1,4 +1,3 @@
-import DashboardController from './DashboardController'
 import ActivityController from './ActivityController'
 import ActivityUpdateController from './ActivityUpdateController'
 import HandoverController from './HandoverController'
@@ -7,7 +6,6 @@ import TeamController from './TeamController'
 import Settings from './Settings'
 
 const Controllers = {
-    DashboardController: Object.assign(DashboardController, DashboardController),
     ActivityController: Object.assign(ActivityController, ActivityController),
     ActivityUpdateController: Object.assign(ActivityUpdateController, ActivityUpdateController),
     HandoverController: Object.assign(HandoverController, HandoverController),

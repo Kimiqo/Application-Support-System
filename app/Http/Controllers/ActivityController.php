@@ -14,8 +14,11 @@ class ActivityController extends Controller
      */
     public function index(): View
     {
+        // Retrieve activities ordered alphabetically by title
+        // We use pagination (10 per page) to ensure fast load times and manageable UI lists
         $activities = Activity::orderBy('title')->paginate(10);
 
+        // Inject the paginated activities collection into the view
         return view('activities.index', [
             'activities' => $activities,
         ]);
@@ -34,13 +37,17 @@ class ActivityController extends Controller
      */
     public function store(Request $request): RedirectResponse
     {
+        // Validate incoming request data to ensure data integrity
+        // 'title' is required and has a max length to prevent database string overflow
         $attributes = $request->validate([
             'title' => ['required', 'string', 'max:255'],
             'description' => ['nullable', 'string'],
         ]);
 
+        // Persist the new validated activity to the database
         Activity::create($attributes);
 
+        // Redirect back to the activity index with a success flash message for UX feedback
         return redirect()->route('activities.index')
             ->with('success', 'Activity created successfully.');
     }
@@ -60,13 +67,16 @@ class ActivityController extends Controller
      */
     public function update(Request $request, Activity $activity): RedirectResponse
     {
+        // Validate the request data before updating the model
         $attributes = $request->validate([
             'title' => ['required', 'string', 'max:255'],
             'description' => ['nullable', 'string'],
         ]);
 
+        // Apply the updated attributes to the existing Activity model and save to DB
         $activity->update($attributes);
 
+        // Redirect back to the index view with a success notification
         return redirect()->route('activities.index')
             ->with('success', 'Activity updated successfully.');
     }
@@ -76,8 +86,10 @@ class ActivityController extends Controller
      */
     public function destroy(Activity $activity): RedirectResponse
     {
+        // Delete the specified activity from the database
         $activity->delete();
 
+        // Return to the index view with confirmation
         return redirect()->route('activities.index')
             ->with('success', 'Activity deleted successfully.');
     }

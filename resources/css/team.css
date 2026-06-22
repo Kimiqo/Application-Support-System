@@ -1,0 +1,163 @@
+/**
+ * =============================================================
+ * team.css
+ * Styles for the Team directory page
+ * (resources/views/team/index.blade.php).
+ * Displays all registered users as cards with per-user stats,
+ * active/inactive status, and last activity information.
+ * =============================================================
+ */
+
+/* ── Page hero ───────────────────────────────────────────────── */
+.tm-hero {
+    background: linear-gradient(135deg, var(--slate-900) 0%, var(--indigo-700) 100%);
+    border-radius: 1.25rem;
+    padding: 1.75rem 2rem;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Violet radial glow overlay */
+.tm-hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 85% 0%, rgba(139,92,246,.4) 0%, transparent 65%);
+    pointer-events: none;
+}
+
+/* ── Summary stat pills inside the hero ──────────────────────── */
+.tm-stat-pill {
+    background: rgba(255,255,255,.08);
+    border: 1px solid rgba(255,255,255,.14);
+    border-radius: .75rem;
+    padding: .75rem 1.25rem;
+    min-width: 110px;
+    text-align: center;
+    backdrop-filter: blur(8px);
+}
+
+/* ── Responsive user card grid (auto-fill, min 280px per card) ── */
+.tm-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1rem;
+}
+
+/* ── Individual user card ────────────────────────────────────── */
+.tm-card {
+    background: #fff;
+    border: 1px solid var(--slate-200);
+    border-radius: 1.125rem;
+    overflow: hidden;
+    transition: box-shadow .2s, transform .2s;
+    display: flex;
+    flex-direction: column;
+}
+.tm-card:hover {
+    box-shadow: 0 8px 24px rgba(0,0,0,.09);
+    transform: translateY(-2px); /* subtle lift on hover */
+}
+
+/* ── Colour band at the top of each card ─────────────────────── *
+ * Indigo/violet by default — switches to emerald when the user
+ * has logged at least one update today (active state).           */
+.tm-card-band {
+    height: 4px;
+    background: linear-gradient(90deg, var(--indigo-500), var(--violet-500));
+}
+.tm-card-band.active {
+    background: linear-gradient(90deg, var(--emerald-500), var(--indigo-500));
+}
+
+/* Card content area (grows to fill available height) */
+.tm-card-body { padding: 1.25rem; flex: 1; }
+
+/* ── User avatar circle (gradient with initials) ─────────────── */
+.tm-avatar {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--indigo-500), var(--violet-500));
+    color: #fff;
+    font-size: .9375rem;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-bottom: .875rem;
+}
+
+/* ── Online/offline indicator dot ────────────────────────────── */
+.status-dot {
+    width: .625rem;
+    height: .625rem;
+    border-radius: 50%;
+    display: inline-block;
+    flex-shrink: 0;
+}
+/* Glowing green if the user has activity today */
+.status-dot.active   { background: var(--emerald-500); box-shadow: 0 0 0 3px rgba(16,185,129,.2); }
+/* Muted grey if no activity today */
+.status-dot.inactive { background: var(--slate-300); }
+
+/* ── Three-column mini stats row inside each card ────────────── */
+.tm-mini-stats {
+    display: flex;
+    gap: .75rem;
+    margin-top: .875rem;
+    padding-top: .875rem;
+    border-top: 1px solid var(--slate-100);
+}
+
+.tm-mini-stat {
+    flex: 1;
+    text-align: center;
+}
+
+/* Large numeric value */
+.tm-mini-stat-val {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--slate-900);
+    display: block;
+    line-height: 1.2;
+}
+/* Accent colour for today's update count */
+.tm-mini-stat-val.accent { color: var(--indigo-600); }
+
+/* Small label below the number */
+.tm-mini-stat-label {
+    font-size: .7rem;
+    font-weight: 600;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--slate-400);
+    display: block;
+    margin-top: .2rem;
+}
+
+/* ── "Last activity" footer strip ────────────────────────────── */
+.tm-last {
+    padding: .75rem 1.25rem;
+    background: var(--slate-50);
+    border-top: 1px solid var(--slate-100);
+    font-size: .75rem;
+    color: var(--slate-400);
+    display: flex;
+    align-items: center;
+    gap: .375rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.tm-last strong { color: var(--slate-600); font-weight: 600; }
+
+/* ── Empty state (no users in the system) ────────────────────── */
+.tm-empty {
+    text-align: center;
+    padding: 4rem 1rem;
+    color: var(--slate-400);
+}

@@ -38,10 +38,12 @@
 
     /* ── Base card ───────────────────────────────────────── */
     .dt-card {
-        background: #fff;
-        border: 1px solid var(--slate-200);
+        background: rgba(255, 255, 255, 0.6);
+        backdrop-filter: blur(24px);
+        -webkit-backdrop-filter: blur(24px);
+        border: 1px solid rgba(255, 255, 255, 0.5);
         border-radius: 1.25rem;
-        box-shadow: 0 1px 3px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04);
+        box-shadow: 0 8px 30px rgba(0,0,0,0.04);
     }
 
     /* ── Hero header ─────────────────────────────────────── */

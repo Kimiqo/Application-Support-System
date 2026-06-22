@@ -82,7 +82,7 @@ index.form = indexForm
 
 /**
 * @see \App\Http\Controllers\ActivityController::create
-* @see app/Http/Controllers/ActivityController.php:27
+* @see app/Http/Controllers/ActivityController.php:30
 * @route '/activities/create'
 */
 export const create = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -97,7 +97,7 @@ create.definition = {
 
 /**
 * @see \App\Http\Controllers\ActivityController::create
-* @see app/Http/Controllers/ActivityController.php:27
+* @see app/Http/Controllers/ActivityController.php:30
 * @route '/activities/create'
 */
 create.url = (options?: RouteQueryOptions) => {
@@ -106,7 +106,7 @@ create.url = (options?: RouteQueryOptions) => {
 
 /**
 * @see \App\Http\Controllers\ActivityController::create
-* @see app/Http/Controllers/ActivityController.php:27
+* @see app/Http/Controllers/ActivityController.php:30
 * @route '/activities/create'
 */
 create.get = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -116,7 +116,7 @@ create.get = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
 
 /**
 * @see \App\Http\Controllers\ActivityController::create
-* @see app/Http/Controllers/ActivityController.php:27
+* @see app/Http/Controllers/ActivityController.php:30
 * @route '/activities/create'
 */
 create.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
@@ -126,7 +126,7 @@ create.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
 
 /**
 * @see \App\Http\Controllers\ActivityController::create
-* @see app/Http/Controllers/ActivityController.php:27
+* @see app/Http/Controllers/ActivityController.php:30
 * @route '/activities/create'
 */
 const createForm = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -136,7 +136,7 @@ const createForm = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => 
 
 /**
 * @see \App\Http\Controllers\ActivityController::create
-* @see app/Http/Controllers/ActivityController.php:27
+* @see app/Http/Controllers/ActivityController.php:30
 * @route '/activities/create'
 */
 createForm.get = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -146,7 +146,7 @@ createForm.get = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
 
 /**
 * @see \App\Http\Controllers\ActivityController::create
-* @see app/Http/Controllers/ActivityController.php:27
+* @see app/Http/Controllers/ActivityController.php:30
 * @route '/activities/create'
 */
 createForm.head = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -163,7 +163,7 @@ create.form = createForm
 
 /**
 * @see \App\Http\Controllers\ActivityController::store
-* @see app/Http/Controllers/ActivityController.php:35
+* @see app/Http/Controllers/ActivityController.php:38
 * @route '/activities'
 */
 export const store = (options?: RouteQueryOptions): RouteDefinition<'post'> => ({
@@ -178,7 +178,7 @@ store.definition = {
 
 /**
 * @see \App\Http\Controllers\ActivityController::store
-* @see app/Http/Controllers/ActivityController.php:35
+* @see app/Http/Controllers/ActivityController.php:38
 * @route '/activities'
 */
 store.url = (options?: RouteQueryOptions) => {
@@ -187,7 +187,7 @@ store.url = (options?: RouteQueryOptions) => {
 
 /**
 * @see \App\Http\Controllers\ActivityController::store
-* @see app/Http/Controllers/ActivityController.php:35
+* @see app/Http/Controllers/ActivityController.php:38
 * @route '/activities'
 */
 store.post = (options?: RouteQueryOptions): RouteDefinition<'post'> => ({
@@ -197,7 +197,7 @@ store.post = (options?: RouteQueryOptions): RouteDefinition<'post'> => ({
 
 /**
 * @see \App\Http\Controllers\ActivityController::store
-* @see app/Http/Controllers/ActivityController.php:35
+* @see app/Http/Controllers/ActivityController.php:38
 * @route '/activities'
 */
 const storeForm = (options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -207,7 +207,7 @@ const storeForm = (options?: RouteQueryOptions): RouteFormDefinition<'post'> => 
 
 /**
 * @see \App\Http\Controllers\ActivityController::store
-* @see app/Http/Controllers/ActivityController.php:35
+* @see app/Http/Controllers/ActivityController.php:38
 * @route '/activities'
 */
 storeForm.post = (options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -219,7 +219,7 @@ store.form = storeForm
 
 /**
 * @see \App\Http\Controllers\ActivityController::edit
-* @see app/Http/Controllers/ActivityController.php:51
+* @see app/Http/Controllers/ActivityController.php:58
 * @route '/activities/{activity}/edit'
 */
 export const edit = (args: { activity: number | { id: number } } | [activity: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -234,7 +234,7 @@ edit.definition = {
 
 /**
 * @see \App\Http\Controllers\ActivityController::edit
-* @see app/Http/Controllers/ActivityController.php:51
+* @see app/Http/Controllers/ActivityController.php:58
 * @route '/activities/{activity}/edit'
 */
 edit.url = (args: { activity: number | { id: number } } | [activity: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions) => {
@@ -267,7 +267,7 @@ edit.url = (args: { activity: number | { id: number } } | [activity: number | { 
 
 /**
 * @see \App\Http\Controllers\ActivityController::edit
-* @see app/Http/Controllers/ActivityController.php:51
+* @see app/Http/Controllers/ActivityController.php:58
 * @route '/activities/{activity}/edit'
 */
 edit.get = (args: { activity: number | { id: number } } | [activity: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -277,7 +277,7 @@ edit.get = (args: { activity: number | { id: number } } | [activity: number | { 
 
 /**
 * @see \App\Http\Controllers\ActivityController::edit
-* @see app/Http/Controllers/ActivityController.php:51
+* @see app/Http/Controllers/ActivityController.php:58
 * @route '/activities/{activity}/edit'
 */
 edit.head = (args: { activity: number | { id: number } } | [activity: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'head'> => ({
@@ -287,7 +287,7 @@ edit.head = (args: { activity: number | { id: number } } | [activity: number | {
 
 /**
 * @see \App\Http\Controllers\ActivityController::edit
-* @see app/Http/Controllers/ActivityController.php:51
+* @see app/Http/Controllers/ActivityController.php:58
 * @route '/activities/{activity}/edit'
 */
 const editForm = (args: { activity: number | { id: number } } | [activity: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -297,7 +297,7 @@ const editForm = (args: { activity: number | { id: number } } | [activity: numbe
 
 /**
 * @see \App\Http\Controllers\ActivityController::edit
-* @see app/Http/Controllers/ActivityController.php:51
+* @see app/Http/Controllers/ActivityController.php:58
 * @route '/activities/{activity}/edit'
 */
 editForm.get = (args: { activity: number | { id: number } } | [activity: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -307,7 +307,7 @@ editForm.get = (args: { activity: number | { id: number } } | [activity: number 
 
 /**
 * @see \App\Http\Controllers\ActivityController::edit
-* @see app/Http/Controllers/ActivityController.php:51
+* @see app/Http/Controllers/ActivityController.php:58
 * @route '/activities/{activity}/edit'
 */
 editForm.head = (args: { activity: number | { id: number } } | [activity: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -324,7 +324,7 @@ edit.form = editForm
 
 /**
 * @see \App\Http\Controllers\ActivityController::update
-* @see app/Http/Controllers/ActivityController.php:61
+* @see app/Http/Controllers/ActivityController.php:68
 * @route '/activities/{activity}'
 */
 export const update = (args: { activity: number | { id: number } } | [activity: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'put'> => ({
@@ -339,7 +339,7 @@ update.definition = {
 
 /**
 * @see \App\Http\Controllers\ActivityController::update
-* @see app/Http/Controllers/ActivityController.php:61
+* @see app/Http/Controllers/ActivityController.php:68
 * @route '/activities/{activity}'
 */
 update.url = (args: { activity: number | { id: number } } | [activity: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions) => {
@@ -372,7 +372,7 @@ update.url = (args: { activity: number | { id: number } } | [activity: number | 
 
 /**
 * @see \App\Http\Controllers\ActivityController::update
-* @see app/Http/Controllers/ActivityController.php:61
+* @see app/Http/Controllers/ActivityController.php:68
 * @route '/activities/{activity}'
 */
 update.put = (args: { activity: number | { id: number } } | [activity: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'put'> => ({
@@ -382,7 +382,7 @@ update.put = (args: { activity: number | { id: number } } | [activity: number | 
 
 /**
 * @see \App\Http\Controllers\ActivityController::update
-* @see app/Http/Controllers/ActivityController.php:61
+* @see app/Http/Controllers/ActivityController.php:68
 * @route '/activities/{activity}'
 */
 update.patch = (args: { activity: number | { id: number } } | [activity: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'patch'> => ({
@@ -392,7 +392,7 @@ update.patch = (args: { activity: number | { id: number } } | [activity: number 
 
 /**
 * @see \App\Http\Controllers\ActivityController::update
-* @see app/Http/Controllers/ActivityController.php:61
+* @see app/Http/Controllers/ActivityController.php:68
 * @route '/activities/{activity}'
 */
 const updateForm = (args: { activity: number | { id: number } } | [activity: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -407,7 +407,7 @@ const updateForm = (args: { activity: number | { id: number } } | [activity: num
 
 /**
 * @see \App\Http\Controllers\ActivityController::update
-* @see app/Http/Controllers/ActivityController.php:61
+* @see app/Http/Controllers/ActivityController.php:68
 * @route '/activities/{activity}'
 */
 updateForm.put = (args: { activity: number | { id: number } } | [activity: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -422,7 +422,7 @@ updateForm.put = (args: { activity: number | { id: number } } | [activity: numbe
 
 /**
 * @see \App\Http\Controllers\ActivityController::update
-* @see app/Http/Controllers/ActivityController.php:61
+* @see app/Http/Controllers/ActivityController.php:68
 * @route '/activities/{activity}'
 */
 updateForm.patch = (args: { activity: number | { id: number } } | [activity: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -439,7 +439,7 @@ update.form = updateForm
 
 /**
 * @see \App\Http\Controllers\ActivityController::destroy
-* @see app/Http/Controllers/ActivityController.php:77
+* @see app/Http/Controllers/ActivityController.php:87
 * @route '/activities/{activity}'
 */
 export const destroy = (args: { activity: number | { id: number } } | [activity: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'delete'> => ({
@@ -454,7 +454,7 @@ destroy.definition = {
 
 /**
 * @see \App\Http\Controllers\ActivityController::destroy
-* @see app/Http/Controllers/ActivityController.php:77
+* @see app/Http/Controllers/ActivityController.php:87
 * @route '/activities/{activity}'
 */
 destroy.url = (args: { activity: number | { id: number } } | [activity: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions) => {
@@ -487,7 +487,7 @@ destroy.url = (args: { activity: number | { id: number } } | [activity: number |
 
 /**
 * @see \App\Http\Controllers\ActivityController::destroy
-* @see app/Http/Controllers/ActivityController.php:77
+* @see app/Http/Controllers/ActivityController.php:87
 * @route '/activities/{activity}'
 */
 destroy.delete = (args: { activity: number | { id: number } } | [activity: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'delete'> => ({
@@ -497,7 +497,7 @@ destroy.delete = (args: { activity: number | { id: number } } | [activity: numbe
 
 /**
 * @see \App\Http\Controllers\ActivityController::destroy
-* @see app/Http/Controllers/ActivityController.php:77
+* @see app/Http/Controllers/ActivityController.php:87
 * @route '/activities/{activity}'
 */
 const destroyForm = (args: { activity: number | { id: number } } | [activity: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -512,7 +512,7 @@ const destroyForm = (args: { activity: number | { id: number } } | [activity: nu
 
 /**
 * @see \App\Http\Controllers\ActivityController::destroy
-* @see app/Http/Controllers/ActivityController.php:77
+* @see app/Http/Controllers/ActivityController.php:87
 * @route '/activities/{activity}'
 */
 destroyForm.delete = (args: { activity: number | { id: number } } | [activity: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
